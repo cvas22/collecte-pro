@@ -4,7 +4,7 @@ import os
 
 from django.conf import settings
 
-from docxtpl import DocxTemplate, RichText
+from docform import DocxTemplate, RichText
 
 from .upload_path import questionnaire_file_path
 
